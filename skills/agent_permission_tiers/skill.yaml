@@ -1,0 +1,5 @@
+name: "agent_permission_tiers"
+title: "Agent Permission Tiers"
+description: "Classify an action by reversibility, blast radius, and uncertainty before executing, confirming, or refusing it."
+category: "Work and knowledge"
+include_in_prompt: true
