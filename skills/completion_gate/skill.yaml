@@ -1,0 +1,5 @@
+name: "completion_gate"
+title: "Completion Gate"
+description: "Before reporting a multi-step task complete, reconcile goal, result, evidence, permission, and memory; verify on the layer the user uses, state negative-conclusion scope, keep small regression checks for real failures, and retire mechanisms that cost more than they help."
+category: "Work and knowledge"
+include_in_prompt: true
