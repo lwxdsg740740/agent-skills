@@ -1,0 +1,5 @@
+name: "memory_credibility_audit"
+title: "Memory Credibility Audit"
+description: "Audit, import, merge, or GC agent memory so facts, speculation, corrections, and stale items stay distinguishable and traceable; GC inventories resident and topic memory and proposes compression or moves without silently deleting."
+category: "Work and knowledge"
+include_in_prompt: true
