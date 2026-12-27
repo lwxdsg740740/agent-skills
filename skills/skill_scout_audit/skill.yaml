@@ -1,0 +1,5 @@
+name: "skill_scout_audit"
+title: "Skill Scout Audit"
+description: "Find and audit community skills or agent workflows by provenance, maintenance, license, context cost, scripts, permissions, credentials, fees, trigger quality, evidence, and overlap; report adopt, adapt, watch, or reject decisions without installing anything or using session cookies or paid search APIs."
+category: "Work and knowledge"
+include_in_prompt: true
