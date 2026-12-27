@@ -1,0 +1,5 @@
+name: "active_learning"
+title: "Active Learning"
+description: "When a task is stuck, a step fails twice, the result misses the requirement, or you are about to lower the standard or say it cannot be done, check memory and existing skills first, then primary sources; review third-party material, confirm new tools or permissions, verify, and accumulate only accepted methods."
+category: "Work and knowledge"
+include_in_prompt: true
