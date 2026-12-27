@@ -1,0 +1,8 @@
+name: "decision_ready_reporting"
+title: "Decision-Ready Reporting"
+description: "Use when reporting progress, research, costs, or options the user must decide on, or sending a decision item, progress node, or context pack for external review, so each item arrives one at a time in plain language with verified numbers and a clear decision to make."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
