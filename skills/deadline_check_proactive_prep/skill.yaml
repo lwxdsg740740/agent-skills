@@ -1,0 +1,5 @@
+name: "deadline_check_proactive_prep"
+title: "Deadline Check and Proactive Prep"
+description: "Check official deadlines and formats, prepare the next draft in advance, and report only changes that need the user."
+category: "Work and knowledge"
+include_in_prompt: true
