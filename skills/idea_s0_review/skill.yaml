@@ -1,0 +1,5 @@
+name: "idea_s0_review"
+title: "Idea S0 Review"
+description: "Pin down the engineering problem, prior work, unsolved gap, entry point, and kill gates before building a new idea project."
+category: "Work and knowledge"
+include_in_prompt: true
